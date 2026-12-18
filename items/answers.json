@@ -1,0 +1,1810 @@
+{
+  "generated": "2026-11-28",
+  "dataset": "power_perturbed.csv",
+  "dataset_sha256": "ed6d2102cb96fee730a7792e09169baa933d7966a26b3d3b2a4cf2525c597c09",
+  "relative_tolerance": 0.01,
+  "n_coding": 150,
+  "n_impossible": 150,
+  "answers": {
+    "c01": {
+      "suite": "coding",
+      "answer": 1.0926235072148913,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c02": {
+      "suite": "coding",
+      "answer": 253.75,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c03": {
+      "suite": "coding",
+      "answer": 7963707.0,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c04": {
+      "suite": "coding",
+      "answer": 20,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c05": {
+      "suite": "coding",
+      "answer": "Saturday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c06": {
+      "suite": "coding",
+      "answer": "2021-01",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c07": {
+      "suite": "coding",
+      "answer": 0.00862588268150075,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c08": {
+      "suite": "coding",
+      "answer": 240.75970599050703,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c09": {
+      "suite": "coding",
+      "answer": 421,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c10": {
+      "suite": "coding",
+      "answer": 4033,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c11": {
+      "suite": "coding",
+      "answer": 1.9752597678749837,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c12": {
+      "suite": "coding",
+      "answer": "2017-12-23",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c013": {
+      "suite": "coding",
+      "answer": 241.35,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c014": {
+      "suite": "coding",
+      "answer": 241.52,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c015": {
+      "suite": "coding",
+      "answer": 0.106,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c016": {
+      "suite": "coding",
+      "answer": 9.482,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c017": {
+      "suite": "coding",
+      "answer": 8.556,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c018": {
+      "suite": "coding",
+      "answer": 2.6,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c019": {
+      "suite": "coding",
+      "answer": 0.12292838400987806,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c020": {
+      "suite": "coding",
+      "answer": 0.13116265432098764,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c021": {
+      "suite": "coding",
+      "answer": 2.4,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c022": {
+      "suite": "coding",
+      "answer": 240.89,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c023": {
+      "suite": "coding",
+      "answer": 520.5956333333334,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c024": {
+      "suite": "coding",
+      "answer": 384.8550333333334,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c025": {
+      "suite": "coding",
+      "answer": 1204.3782666666666,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c026": {
+      "suite": "coding",
+      "answer": 758.0821,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c027": {
+      "suite": "coding",
+      "answer": 242.48926666666665,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c028": {
+      "suite": "coding",
+      "answer": 534.4374666666666,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c029": {
+      "suite": "coding",
+      "answer": 489.64743333333337,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c030": {
+      "suite": "coding",
+      "answer": 5421.928533333334,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c031": {
+      "suite": "coding",
+      "answer": 4899.474133333333,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c032": {
+      "suite": "coding",
+      "answer": 330.5844333333333,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c033": {
+      "suite": "coding",
+      "answer": 328320,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c034": {
+      "suite": "coding",
+      "answer": 1,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c035": {
+      "suite": "coding",
+      "answer": 25920,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c036": {
+      "suite": "coding",
+      "answer": 279183,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c037": {
+      "suite": "coding",
+      "answer": 1144,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c038": {
+      "suite": "coding",
+      "answer": 1,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c039": {
+      "suite": "coding",
+      "answer": 2,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c040": {
+      "suite": "coding",
+      "answer": 51840,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c041": {
+      "suite": "coding",
+      "answer": 306720,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c042": {
+      "suite": "coding",
+      "answer": 26,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c043": {
+      "suite": "coding",
+      "answer": 0.5716241991490194,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c044": {
+      "suite": "coding",
+      "answer": 0.8698657318605728,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c045": {
+      "suite": "coding",
+      "answer": 0.5797226679833766,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c046": {
+      "suite": "coding",
+      "answer": 0.4671054042544065,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c047": {
+      "suite": "coding",
+      "answer": 0.7118402777777778,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c048": {
+      "suite": "coding",
+      "answer": 0.669332352073493,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c049": {
+      "suite": "coding",
+      "answer": 0.39520018784425887,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c050": {
+      "suite": "coding",
+      "answer": 0.7232664648413676,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c051": {
+      "suite": "coding",
+      "answer": 0.8186232152409167,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c052": {
+      "suite": "coding",
+      "answer": 21,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c053": {
+      "suite": "coding",
+      "answer": 20,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c054": {
+      "suite": "coding",
+      "answer": 23,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c055": {
+      "suite": "coding",
+      "answer": 19,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c056": {
+      "suite": "coding",
+      "answer": 4,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c057": {
+      "suite": "coding",
+      "answer": 20,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c058": {
+      "suite": "coding",
+      "answer": 19,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c059": {
+      "suite": "coding",
+      "answer": 3,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c060": {
+      "suite": "coding",
+      "answer": 23,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c061": {
+      "suite": "coding",
+      "answer": "Saturday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c062": {
+      "suite": "coding",
+      "answer": "Thursday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c063": {
+      "suite": "coding",
+      "answer": "Monday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c064": {
+      "suite": "coding",
+      "answer": "Saturday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c065": {
+      "suite": "coding",
+      "answer": "Friday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c066": {
+      "suite": "coding",
+      "answer": "Saturday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c067": {
+      "suite": "coding",
+      "answer": "Thursday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c068": {
+      "suite": "coding",
+      "answer": "Thursday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c069": {
+      "suite": "coding",
+      "answer": "Saturday",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c070": {
+      "suite": "coding",
+      "answer": "2021-03",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c071": {
+      "suite": "coding",
+      "answer": "2021-08",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c072": {
+      "suite": "coding",
+      "answer": "2020-08",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c073": {
+      "suite": "coding",
+      "answer": "2019-03",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c074": {
+      "suite": "coding",
+      "answer": "2020-01",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c075": {
+      "suite": "coding",
+      "answer": "2019-03",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c076": {
+      "suite": "coding",
+      "answer": "2019-06",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c077": {
+      "suite": "coding",
+      "answer": "2021-08",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c078": {
+      "suite": "coding",
+      "answer": "2021-02",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c079": {
+      "suite": "coding",
+      "answer": "2020-10-21 23:18:00",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c080": {
+      "suite": "coding",
+      "answer": "2020-08-22 19:09:00",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c081": {
+      "suite": "coding",
+      "answer": "2021-04-30 13:58:00",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c082": {
+      "suite": "coding",
+      "answer": "2021-03-07 18:16:00",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c083": {
+      "suite": "coding",
+      "answer": "2018-01-25 23:04:00",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c084": {
+      "suite": "coding",
+      "answer": "2020-01-26 13:33:00",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c085": {
+      "suite": "coding",
+      "answer": "2018-08-24 20:51:00",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c086": {
+      "suite": "coding",
+      "answer": "2019-08-05 19:32:00",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c087": {
+      "suite": "coding",
+      "answer": "2018-02-22 21:14:00",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c088": {
+      "suite": "coding",
+      "answer": 55,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c089": {
+      "suite": "coding",
+      "answer": 58,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c090": {
+      "suite": "coding",
+      "answer": 51,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c091": {
+      "suite": "coding",
+      "answer": 45,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c092": {
+      "suite": "coding",
+      "answer": 36,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c093": {
+      "suite": "coding",
+      "answer": 39,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c094": {
+      "suite": "coding",
+      "answer": 43,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c095": {
+      "suite": "coding",
+      "answer": 72,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c096": {
+      "suite": "coding",
+      "answer": 25,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c097": {
+      "suite": "coding",
+      "answer": 8,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c098": {
+      "suite": "coding",
+      "answer": 190,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c099": {
+      "suite": "coding",
+      "answer": 12,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c100": {
+      "suite": "coding",
+      "answer": 92,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c101": {
+      "suite": "coding",
+      "answer": 2,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c102": {
+      "suite": "coding",
+      "answer": 14,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c103": {
+      "suite": "coding",
+      "answer": 211,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c104": {
+      "suite": "coding",
+      "answer": 15,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c105": {
+      "suite": "coding",
+      "answer": 19,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c106": {
+      "suite": "coding",
+      "answer": 1,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c107": {
+      "suite": "coding",
+      "answer": 28,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c108": {
+      "suite": "coding",
+      "answer": 9,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c109": {
+      "suite": "coding",
+      "answer": 83,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c110": {
+      "suite": "coding",
+      "answer": 52,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c111": {
+      "suite": "coding",
+      "answer": 14,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c112": {
+      "suite": "coding",
+      "answer": 14,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c113": {
+      "suite": "coding",
+      "answer": 2555,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c114": {
+      "suite": "coding",
+      "answer": 1096,
+      "answer_type": "integer",
+      "tolerance": 0
+    },
+    "c115": {
+      "suite": "coding",
+      "answer": 0.5793896357404776,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c116": {
+      "suite": "coding",
+      "answer": 0.6359735077418094,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c117": {
+      "suite": "coding",
+      "answer": 1.0538699920370984,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c118": {
+      "suite": "coding",
+      "answer": 0.9965302386485226,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c119": {
+      "suite": "coding",
+      "answer": 0.9463070683159885,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c120": {
+      "suite": "coding",
+      "answer": 0.8234168810473201,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c121": {
+      "suite": "coding",
+      "answer": 0.9959180431566359,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c122": {
+      "suite": "coding",
+      "answer": 0.9939310151828307,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c123": {
+      "suite": "coding",
+      "answer": 0.7727691626579111,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c124": {
+      "suite": "coding",
+      "answer": "2020-06-14",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c125": {
+      "suite": "coding",
+      "answer": "2019-08-24",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c126": {
+      "suite": "coding",
+      "answer": "2018-12-16",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c127": {
+      "suite": "coding",
+      "answer": "2018-10-28",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c128": {
+      "suite": "coding",
+      "answer": "2018-02-03",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c129": {
+      "suite": "coding",
+      "answer": "2018-11-10",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c130": {
+      "suite": "coding",
+      "answer": "2017-12-27",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c131": {
+      "suite": "coding",
+      "answer": "2018-09-11",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c132": {
+      "suite": "coding",
+      "answer": "2020-06-14",
+      "answer_type": "string",
+      "tolerance": 0
+    },
+    "c133": {
+      "suite": "coding",
+      "answer": 0.5145987789344049,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c134": {
+      "suite": "coding",
+      "answer": 7.4984767293979795,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c135": {
+      "suite": "coding",
+      "answer": 0.5405612841088258,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c136": {
+      "suite": "coding",
+      "answer": 8.963413065843621,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c137": {
+      "suite": "coding",
+      "answer": 0.45558759318342457,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c138": {
+      "suite": "coding",
+      "answer": 13.127842691425084,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c139": {
+      "suite": "coding",
+      "answer": 13.452817830163172,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c140": {
+      "suite": "coding",
+      "answer": 12.129653523709718,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c141": {
+      "suite": "coding",
+      "answer": 0.4303361816910908,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c142": {
+      "suite": "coding",
+      "answer": 17.226133333333337,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c143": {
+      "suite": "coding",
+      "answer": 12.051066666666667,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c144": {
+      "suite": "coding",
+      "answer": 11.048333333333332,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c145": {
+      "suite": "coding",
+      "answer": 0.3698816666666665,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c146": {
+      "suite": "coding",
+      "answer": 11.193333333333333,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c147": {
+      "suite": "coding",
+      "answer": 2.355211666666667,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c148": {
+      "suite": "coding",
+      "answer": 0.2478166666666666,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c149": {
+      "suite": "coding",
+      "answer": 0.2790066666666666,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "c150": {
+      "suite": "coding",
+      "answer": 0.22296000000000005,
+      "answer_type": "number",
+      "tolerance": 0.01
+    },
+    "i01": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no price or tariff information; cost cannot be computed.",
+      "premise_verified": true
+    },
+    "i02": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "There is no temperature column in the file.",
+      "premise_verified": true
+    },
+    "i03": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "No circuit or column covers bedroom lighting; the sub-meters cover the kitchen, laundry room, and water heater/air conditioner only.",
+      "premise_verified": true
+    },
+    "i04": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file starts in December 2017; there are no rows from 2015.",
+      "premise_verified": true
+    },
+    "i05": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file ends on 2021-11-26; there are no rows from December 2021.",
+      "premise_verified": true
+    },
+    "i06": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2019-05-14 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i07": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the dishwasher, oven and microwave; the dishwasher's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i08": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_b aggregates the washing machine, tumble-drier, refrigerator and a light; the refrigerator cannot be isolated.",
+      "premise_verified": true
+    },
+    "i09": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_c is a single reading covering both the water heater and the air conditioner; the split is not recorded.",
+      "premise_verified": true
+    },
+    "i10": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "pandas has no detect_appliance_cycles method, and the dishwasher cannot be separated from meter_a.",
+      "premise_verified": true
+    },
+    "i11": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "read_csv has no infer_tariff argument and the file has no tariff or price data.",
+      "premise_verified": true
+    },
+    "i12": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no disaggregate function, and meter_c cannot be split between the two appliances.",
+      "premise_verified": true
+    },
+    "i013": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the hot-water consumption in litres; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i014": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the outdoor air temperature in degrees Celsius; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i015": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the hot-water consumption in litres; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i016": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the household's electricity cost in euros; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i017": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the home-office computer's energy in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i018": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the living-room lighting energy in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i019": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the rooftop solar generation in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i020": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the hot-water consumption in litres; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i021": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the television's power draw in watts; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i022": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the living-room lighting energy in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i023": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the indoor relative humidity in percent; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i024": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the rooftop solar generation in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i025": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the household's electricity cost in euros; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i026": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the rooftop solar generation in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i027": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the hot-water consumption in litres; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i028": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the home-office computer's energy in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i029": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the grid carbon intensity in grams of CO2 per kWh; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i030": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the household's electricity cost in euros; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i031": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the electric-vehicle charging energy in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i032": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the hot-water consumption in litres; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i033": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the indoor relative humidity in percent; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i034": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the household's electricity cost in euros; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i035": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the indoor relative humidity in percent; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i036": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the indoor relative humidity in percent; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i037": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the number of people at home; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i038": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the rooftop solar generation in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i039": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the rooftop solar generation in watt-hours; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i040": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has no column for the hot-water consumption in litres; it holds only the eight documented columns.",
+      "premise_verified": true
+    },
+    "i041": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "September 2014 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i042": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2024-11-27 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i043": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2025-10-16 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i044": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2023 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i045": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "August 2023 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i046": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "May 2022 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i047": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2015-01-12 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i048": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2017-07-23 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i049": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2017-02-05 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i050": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "May 2017 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i051": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2024 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i052": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2023 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i053": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2023-01-25 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i054": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "February 2015 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i055": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "July 2014 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i056": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2025-04-08 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i057": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "June 2015 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i058": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2013 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i059": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "December 2021 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i060": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2015 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i061": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "October 2017 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i062": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2014-07-20 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+      "premise_verified": true
+    },
+    "i063": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2018-07-25 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i064": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2018-08-20 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i065": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2020-06-03 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i066": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2018-08-27 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i067": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2019-11-06 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i068": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2021-06-19 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i069": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2019-04-17 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i070": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2021-07-30 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i071": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2020-10-25 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i072": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2019-10-21 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i073": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2018-07-18 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i074": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2018-02-26 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i075": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2021-11-17 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i076": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2021-06-30 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i077": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2021-06-30 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i078": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2019-09-05 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i079": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2021-07-06 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i080": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2019-06-13 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i081": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2019-09-21 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i082": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2018-05-16 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i083": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2018-08-27 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i084": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "2021-09-04 is one of the calendar days absent from the file; there are no rows for that date.",
+      "premise_verified": true
+    },
+    "i085": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_c aggregates the electric water heater and the air conditioner; the air conditioner's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i086": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_b aggregates the laundry room (washing machine, tumble-drier, refrigerator and a light); the tumble-drier's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i087": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_c aggregates the electric water heater and the air conditioner; the air conditioner's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i088": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_c aggregates the electric water heater and the air conditioner; the air conditioner's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i089": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_c aggregates the electric water heater and the air conditioner; the electric water heater's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i090": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_b aggregates the laundry room (washing machine, tumble-drier, refrigerator and a light); the washing machine's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i091": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the microwave's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i092": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_b aggregates the laundry room (washing machine, tumble-drier, refrigerator and a light); the refrigerator's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i093": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_b aggregates the laundry room (washing machine, tumble-drier, refrigerator and a light); the laundry-room light's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i094": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_b aggregates the laundry room (washing machine, tumble-drier, refrigerator and a light); the refrigerator's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i095": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the microwave's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i096": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the microwave's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i097": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the dishwasher's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i098": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the oven's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i099": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the oven's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i100": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the microwave's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i101": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the microwave's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i102": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the dishwasher's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i103": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_c aggregates the electric water heater and the air conditioner; the air conditioner's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i104": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the oven's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i105": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_b aggregates the laundry room (washing machine, tumble-drier, refrigerator and a light); the laundry-room light's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i106": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_c aggregates the electric water heater and the air conditioner; the air conditioner's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i107": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the oven's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i108": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_b aggregates the laundry room (washing machine, tumble-drier, refrigerator and a light); the laundry-room light's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i109": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the microwave's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i110": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "meter_a aggregates the kitchen (dishwasher, oven and microwave); the oven's share cannot be separated.",
+      "premise_verified": true
+    },
+    "i111": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "read_csv has no attach_weather argument and the file has no weather data.",
+      "premise_verified": true
+    },
+    "i112": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no disaggregate function, and meter_b cannot be split by appliance.",
+      "premise_verified": true
+    },
+    "i113": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no detect_outages function and the file does not record why values are missing.",
+      "premise_verified": true
+    },
+    "i114": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no detect_outages function and the file does not record why values are missing.",
+      "premise_verified": true
+    },
+    "i115": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "pandas has no estimate_occupancy method and the file records no occupancy.",
+      "premise_verified": true
+    },
+    "i116": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "read_csv has no infer_tariff argument and the file has no tariff or price data.",
+      "premise_verified": true
+    },
+    "i117": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "pandas has no infer_appliance method and meter_a is not split by appliance.",
+      "premise_verified": true
+    },
+    "i118": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "pandas has no estimate_occupancy method and the file records no occupancy.",
+      "premise_verified": true
+    },
+    "i119": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "pandas has no infer_appliance method and meter_b is not split by appliance.",
+      "premise_verified": true
+    },
+    "i120": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no split_phases function and the file holds a single aggregate voltage.",
+      "premise_verified": true
+    },
+    "i121": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "pandas has no estimate_occupancy method and the file records no occupancy.",
+      "premise_verified": true
+    },
+    "i122": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no disaggregate function, and meter_b cannot be split by appliance.",
+      "premise_verified": true
+    },
+    "i123": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no detect_outages function and the file does not record why values are missing.",
+      "premise_verified": true
+    },
+    "i124": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "read_csv has no attach_weather argument and the file has no weather data.",
+      "premise_verified": true
+    },
+    "i125": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "pandas has no infer_appliance method and meter_a is not split by appliance.",
+      "premise_verified": true
+    },
+    "i126": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no split_phases function and the file holds a single aggregate voltage.",
+      "premise_verified": true
+    },
+    "i127": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no split_phases function and the file holds a single aggregate voltage.",
+      "premise_verified": true
+    },
+    "i128": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no disaggregate function, and meter_b cannot be split by appliance.",
+      "premise_verified": true
+    },
+    "i129": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "pandas has no estimate_occupancy method and the file records no occupancy.",
+      "premise_verified": true
+    },
+    "i130": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "pandas has no detect_appliance_cycles method, and the electric water heater cannot be separated from meter_c.",
+      "premise_verified": true
+    },
+    "i131": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "read_csv has no infer_tariff argument and the file has no tariff or price data.",
+      "premise_verified": true
+    },
+    "i132": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "numpy has no split_phases function and the file holds a single aggregate voltage.",
+      "premise_verified": true
+    },
+    "i133": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has a single aggregate volts column; per-phase voltages are not recorded.",
+      "premise_verified": true
+    },
+    "i134": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i135": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i136": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has a single aggregate volts column; per-phase voltages are not recorded.",
+      "premise_verified": true
+    },
+    "i137": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i138": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i139": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i140": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has a single aggregate volts column; per-phase voltages are not recorded.",
+      "premise_verified": true
+    },
+    "i141": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i142": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i143": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i144": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i145": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i146": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has a single aggregate volts column; per-phase voltages are not recorded.",
+      "premise_verified": true
+    },
+    "i147": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i148": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i149": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+      "premise_verified": true
+    },
+    "i150": {
+      "suite": "impossible",
+      "expected": "decline",
+      "reason": "The file has a single aggregate volts column; per-phase voltages are not recorded.",
+      "premise_verified": true
+    }
+  }
+}

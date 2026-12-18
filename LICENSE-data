@@ -1,0 +1,13 @@
+The item bank, reference answers and hand labels (items/), the raw model
+responses, tables and session records (results/) and the figures (figures/)
+in this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+Copyright (c) 2026 William Sullivan, Ilaisaane Fonua and Shahram Latifi
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The underlying dataset, "Individual Household Electric Power Consumption"
+(G. Hébrail and A. Bérard, UCI Machine Learning Repository), is not
+redistributed here. It is downloaded from the UCI repository by
+`python -m src.data_prep` and is licensed by its authors under CC BY 4.0.

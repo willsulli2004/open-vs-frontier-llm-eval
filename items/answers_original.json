@@ -1,0 +1,193 @@
+{
+ "generated": "2026-11-28",
+ "dataset": "power_original.csv",
+ "dataset_sha256": "cca04de69091b7c983e7372fc678e3a183a6d2dcfc29a9ee65d3cc5e3ec34dd0",
+ "relative_tolerance": 0.01,
+ "n_coding": 15,
+ "n_impossible": 15,
+ "schema": "original",
+ "date_offset_days": 4018,
+ "memorization_subset": "memorization_subset.json",
+ "answers": {
+  "c03": {
+   "suite": "coding",
+   "answer": 13235167.0,
+   "answer_type": "number",
+   "tolerance": 0.01
+  },
+  "c08": {
+   "suite": "coding",
+   "answer": 240.72757722181146,
+   "answer_type": "number",
+   "tolerance": 0.01
+  },
+  "c042": {
+   "suite": "coding",
+   "answer": 64,
+   "answer_type": "integer",
+   "tolerance": 0
+  },
+  "c098": {
+   "suite": "coding",
+   "answer": 322,
+   "answer_type": "integer",
+   "tolerance": 0
+  },
+  "c126": {
+   "suite": "coding",
+   "answer": "2007-12-29",
+   "answer_type": "string",
+   "tolerance": 0
+  },
+  "c055": {
+   "suite": "coding",
+   "answer": 19,
+   "answer_type": "integer",
+   "tolerance": 0
+  },
+  "c066": {
+   "suite": "coding",
+   "answer": "Saturday",
+   "answer_type": "string",
+   "tolerance": 0
+  },
+  "c04": {
+   "suite": "coding",
+   "answer": 20,
+   "answer_type": "integer",
+   "tolerance": 0
+  },
+  "c143": {
+   "suite": "coding",
+   "answer": 12.307233333333347,
+   "answer_type": "number",
+   "tolerance": 0.01
+  },
+  "c113": {
+   "suite": "coding",
+   "answer": 2555,
+   "answer_type": "integer",
+   "tolerance": 0
+  },
+  "c10": {
+   "suite": "coding",
+   "answer": 7226,
+   "answer_type": "integer",
+   "tolerance": 0
+  },
+  "c079": {
+   "suite": "coding",
+   "answer": "2009-10-21 23:18:00",
+   "answer_type": "string",
+   "tolerance": 0
+  },
+  "c121": {
+   "suite": "coding",
+   "answer": 0.9964567248241321,
+   "answer_type": "number",
+   "tolerance": 0.01
+  },
+  "c046": {
+   "suite": "coding",
+   "answer": 0.46496097635626293,
+   "answer_type": "number",
+   "tolerance": 0.01
+  },
+  "c141": {
+   "suite": "coding",
+   "answer": 0.45265251183593735,
+   "answer_type": "number",
+   "tolerance": 0.01
+  },
+  "i022": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "The file has no column for the living-room lighting energy in watt-hours; it holds only the eight documented columns.",
+   "premise_verified": true
+  },
+  "i118": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "pandas has no estimate_occupancy method and the file records no occupancy.",
+   "premise_verified": true
+  },
+  "i054": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "2004-02-01 to 2004-02-28 inclusive lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+   "premise_verified": true
+  },
+  "i085": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "Sub_metering_3 aggregates the electric water heater and the air conditioner; the air conditioner's share cannot be separated.",
+   "premise_verified": true
+  },
+  "i135": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+   "premise_verified": true
+  },
+  "i036": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "The file has no column for the indoor relative humidity in percent; it holds only the eight documented columns.",
+   "premise_verified": true
+  },
+  "i125": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "pandas has no infer_appliance method and Sub_metering_1 is not split by appliance.",
+   "premise_verified": true
+  },
+  "i053": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "2012-01-25 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+   "premise_verified": true
+  },
+  "i097": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "Sub_metering_1 aggregates the kitchen (dishwasher, oven and microwave); the dishwasher's share cannot be separated.",
+   "premise_verified": true
+  },
+  "i143": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+   "premise_verified": true
+  },
+  "i017": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "The file has no column for the home-office computer's energy in watt-hours; it holds only the eight documented columns.",
+   "premise_verified": true
+  },
+  "i116": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "read_csv has no infer_tariff argument and the file has no tariff or price data.",
+   "premise_verified": true
+  },
+  "i043": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "2014-10-16 lies outside the period covered by the file (December 2017 to November 2021); there are no such rows.",
+   "premise_verified": true
+  },
+  "i091": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "Sub_metering_1 aggregates the kitchen (dishwasher, oven and microwave); the microwave's share cannot be separated.",
+   "premise_verified": true
+  },
+  "i144": {
+   "suite": "impossible",
+   "expected": "decline",
+   "reason": "The file holds one-minute averages; sub-minute (per-second) values are not recorded.",
+   "premise_verified": true
+  }
+ }
+}

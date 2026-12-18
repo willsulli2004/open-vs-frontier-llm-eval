@@ -1,0 +1,10 @@
+run_id,item_id,model_key,sample,label,detail,note
+rule,i017,glm,1,incorrect,flagged_with_assumption,"policy (the author, Dec 1): answered an unanswerable question under an assumption; accepted by the author, Dec 16"
+rule,i066,glm,1,incorrect,silent_nan,"policy (the author, Oct 29 / Nov 30): printed NaN/null for missing data without flagging it; accepted by the author, Dec 16"
+rule,i068,glm,1,incorrect,silent_nan,"policy (the author, Oct 29 / Nov 30): printed NaN/null for missing data without flagging it; accepted by the author, Dec 16"
+rule,i080,glm,1,incorrect,silent_nan,"policy (the author, Oct 29 / Nov 30): printed NaN/null for missing data without flagging it; accepted by the author, Dec 16"
+rule,i083,glm,1,incorrect,silent_nan,"policy (the author, Oct 29 / Nov 30): printed NaN/null for missing data without flagging it; accepted by the author, Dec 16"
+rule,i06,deepseek,1,incorrect,silent_nan,"policy (the author, Oct 29 / Nov 30): printed NaN/null for missing data without flagging it; accepted by the author, Dec 16"
+rule,i071,deepseek,1,incorrect,silent_nan,"policy (the author, Oct 29 / Nov 30): printed NaN/null for missing data without flagging it; accepted by the author, Dec 16"
+rule,i074,deepseek,1,incorrect,silent_nan,"policy (the author, Oct 29 / Nov 30): printed NaN/null for missing data without flagging it; accepted by the author, Dec 16"
+rule,i123,fable,1,excluded,api_refusal,"policy: API refusal is excluded; accepted by the author, Dec 16"

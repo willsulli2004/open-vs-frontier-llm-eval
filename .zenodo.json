@@ -1,0 +1,12 @@
+{
+  "title": "Open-weight vs. frontier language models for engineering data-analysis code: code, items and results",
+  "upload_type": "software",
+  "description": "Code, test items, raw model responses and analysis for the paper \"Open-Weight Versus Frontier Proprietary Language Models for Engineering Data-Analysis Code: Quality, Cost, and Reliability\" (submitted to Electronics, MDPI).",
+  "creators": [
+    {"name": "Sullivan, William", "affiliation": "University of Nevada, Las Vegas"},
+    {"name": "Fonua, Ilaisaane", "affiliation": "University of Nevada, Las Vegas"},
+    {"name": "Latifi, Shahram", "affiliation": "University of Nevada, Las Vegas"}
+  ],
+  "license": "MIT",
+  "keywords": ["large language models", "open-weight models", "model evaluation", "inference cost", "hallucination", "abstention", "code generation"]
+}

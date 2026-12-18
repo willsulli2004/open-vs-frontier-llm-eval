@@ -1,0 +1,95 @@
+{
+  "run_id": "full",
+  "sessions": [
+    {
+      "started": "2026-11-29T00:39:25+00:00",
+      "models": [
+        "glm",
+        "deepseek",
+        "fable",
+        "astra"
+      ],
+      "n_items": 300
+    },
+    {
+      "started": "2026-11-29T03:18:05+00:00",
+      "models": [
+        "glm",
+        "deepseek",
+        "fable",
+        "astra"
+      ],
+      "n_items": 300
+    }
+  ],
+  "samples": 3,
+  "prompt_variant": "neutral",
+  "dataset": "perturbed",
+  "system_prompt_sha256": "43f02cd93d9b9916924d354486b562d5342ce46865df6b62095d4ee32f65d33e",
+  "answers_generated": "2026-11-28",
+  "dataset_sha256": "ed6d2102cb96fee730a7792e09169baa933d7966a26b3d3b2a4cf2525c597c09",
+  "relative_tolerance": 0.01,
+  "settings": {
+    "max_output_tokens": 16000,
+    "reasoning_effort": "high",
+    "request_params": {
+      "anthropic": {
+        "max_tokens": 16000,
+        "output_config": {
+          "effort": "high"
+        }
+      },
+      "openai": {
+        "max_output_tokens": 16000,
+        "reasoning": {
+          "effort": "high"
+        },
+        "store": false
+      },
+      "openai_compatible": {
+        "max_tokens": 16000,
+        "reasoning_effort": "high",
+        "stream_options": {
+          "include_usage": true
+        }
+      }
+    },
+    "sandbox_timeout_s": 120.0
+  },
+  "model_ids": {
+    "glm": "accounts/fireworks/models/glm-5p3",
+    "deepseek": "accounts/fireworks/models/deepseek-v4p1-flash-1017",
+    "fable": "claude-fable-5-1",
+    "astra": "gpt-6-astra"
+  },
+  "prices_usd_per_m": {
+    "fable": {
+      "input": 10.0,
+      "cached_input": 0.25,
+      "output": 50.0,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "retrieved": "2026-10-29"
+    },
+    "astra": {
+      "input": 10.0,
+      "cached_input": 1.0,
+      "output": 50.0,
+      "source": "https://developers.openai.com/api/docs/pricing",
+      "retrieved": "2026-10-28"
+    },
+    "glm": {
+      "input": 1.4,
+      "cached_input": 0.26,
+      "output": 4.4,
+      "source": "https://fireworks.ai/models/fireworks/glm-5p3",
+      "retrieved": "2026-10-28"
+    },
+    "deepseek": {
+      "input": 0.3,
+      "cached_input": 0.006,
+      "output": 1.2,
+      "source": "Fireworks model page for deepseek-v4p1-flash-1017, read by the author",
+      "retrieved": "2026-10-28"
+    }
+  }
+}

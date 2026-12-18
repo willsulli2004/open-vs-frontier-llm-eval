@@ -1,0 +1,2 @@
+n_requests,latency_sum_s_measured,serving_usd_est,serving_usd_per_request_est,run_id,gpu_usd_per_hour_input,gpu_rate_source,gpu_rate_date,session_billed_usd_reported,serving_share_of_bill_pct
+900,2178.545682400465,12.805007399887177,0.014227785999874641,selfhost,21.16,"RunPod deploy page, 4x H200 on-demand",2026-12-16,106.48,12.025739481486829

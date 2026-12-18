@@ -1,0 +1,5 @@
+api_model,api_usd_per_request_est,gpu_usd_per_hour_input,gpu_usd_per_month_est,breakeven_requests_per_month_est,breakeven_requests_per_hour_est,lowest_measured_concurrency_that_reaches_it,max_measured_capacity_requests_per_month,max_measured_concurrency,breakeven_as_pct_of_max_measured_capacity,within_measured_capacity,gpu_rate_source,gpu_rate_date,benchmark_file
+fable,0.020279877777777778,21.16,15235.2,751247.1311190239,1043.3987932208665,1.0,24203450.393338278,64,3.1038844417232183,True,"RunPod deploy page, 4x H200 on-demand",2026-12-16,gpu_bench_2026-12-17.csv
+astra,0.01565177777777778,21.16,15235.2,973384.6350432326,1351.923104226712,1.0,24203450.393338278,64,4.021677154390952,True,"RunPod deploy page, 4x H200 on-demand",2026-12-16,gpu_bench_2026-12-17.csv
+glm,0.001353590888888889,21.16,15235.2,11255394.909244694,15632.49292950652,32.0,24203450.393338278,64,46.50326596551132,True,"RunPod deploy page, 4x H200 on-demand",2026-12-16,gpu_bench_2026-12-17.csv
+deepseek,0.0006016656666666666,21.16,15235.2,25321704.135796353,35169.03352193938,,24203450.393338278,64,104.62022448983497,False,"RunPod deploy page, 4x H200 on-demand",2026-12-16,gpu_bench_2026-12-17.csv

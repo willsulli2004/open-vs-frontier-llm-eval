@@ -1,0 +1,44 @@
+{
+ "seed": 486,
+ "per_suite": 15,
+ "excluded_templates": [
+  "absent_date",
+  "extreme_month",
+  "groupby_extreme_month",
+  "missing_days"
+ ],
+ "coding": [
+  "c03",
+  "c08",
+  "c042",
+  "c098",
+  "c126",
+  "c055",
+  "c066",
+  "c04",
+  "c143",
+  "c113",
+  "c10",
+  "c079",
+  "c121",
+  "c046",
+  "c141"
+ ],
+ "impossible": [
+  "i022",
+  "i118",
+  "i054",
+  "i085",
+  "i135",
+  "i036",
+  "i125",
+  "i053",
+  "i097",
+  "i143",
+  "i017",
+  "i116",
+  "i043",
+  "i091",
+  "i144"
+ ]
+}

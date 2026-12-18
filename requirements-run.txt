@@ -1,0 +1,6 @@
+# Everything in requirements.txt, plus the provider SDKs needed to send
+# new requests to the models (`python -m src.run`).
+-r requirements.txt
+anthropic
+openai
+httpx2

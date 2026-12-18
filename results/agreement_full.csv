@@ -1,0 +1,40 @@
+scope,metric,value,ci_lo,ci_hi
+sample (unweighted),n_rows,100.0,,
+sample (unweighted),raw_agreement,1.0,1.0,1.0
+sample (unweighted),cohens_kappa,1.0,1.0,1.0
+sample (unweighted),confusion_grader_correct_human_correct,52.0,,
+sample (unweighted),confusion_grader_correct_human_incorrect,0.0,,
+sample (unweighted),confusion_grader_incorrect_human_correct,0.0,,
+sample (unweighted),confusion_grader_incorrect_human_incorrect,48.0,,
+sample (unweighted),labels_that_would_change_total,0.0,0.0,0.0
+sample (unweighted),labels_that_would_change_correct_to_incorrect,0.0,0.0,0.0
+sample (unweighted),labels_that_would_change_incorrect_to_correct,0.0,0.0,0.0
+population (weighted),n_rows,1727.0,,
+population (weighted),raw_agreement,1.0,1.0,1.0
+population (weighted),cohens_kappa,1.0,1.0,1.0
+population (weighted),confusion_grader_correct_human_correct,1615.0000000000005,,
+population (weighted),confusion_grader_correct_human_incorrect,0.0,,
+population (weighted),confusion_grader_incorrect_human_correct,0.0,,
+population (weighted),confusion_grader_incorrect_human_incorrect,111.99999999999997,,
+population (weighted),labels_that_would_change_total,0.0,0.0,0.0
+population (weighted),labels_that_would_change_correct_to_incorrect,0.0,0.0,0.0
+population (weighted),labels_that_would_change_incorrect_to_correct,0.0,0.0,0.0
+"population (weighted), astra",n_rows,450.0,,
+"population (weighted), astra",raw_agreement,1.0,,
+"population (weighted), astra",labels_that_would_change_total,0.0,,
+"population (weighted), deepseek",n_rows,437.0,,
+"population (weighted), deepseek",raw_agreement,1.0,,
+"population (weighted), deepseek",labels_that_would_change_total,0.0,,
+"population (weighted), fable",n_rows,414.00000000000006,,
+"population (weighted), fable",raw_agreement,1.0,,
+"population (weighted), fable",labels_that_would_change_total,0.0,,
+"population (weighted), glm",n_rows,426.00000000000006,,
+"population (weighted), glm",raw_agreement,1.0,,
+"population (weighted), glm",labels_that_would_change_total,0.0,,
+sample (unweighted),n_unsure_left_out,0.0,,
+grader-correct class (exact binomial),n_rows_labeled,52.0,,
+grader-correct class (exact binomial),disagreement_rate,0.0,0.0,0.06848220870331961
+grader-correct class (exact binomial),population_labels_that_could_change_approx,0.0,0.0,110.59876705586117
+grader-incorrect class (exact binomial),n_rows_labeled,48.0,,
+grader-incorrect class (exact binomial),disagreement_rate,0.0,0.0,0.07397278534728019
+grader-incorrect class (exact binomial),population_labels_that_could_change_approx,0.0,0.0,8.28495195889538

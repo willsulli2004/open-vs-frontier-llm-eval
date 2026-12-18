@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Open-weight vs. frontier language models for engineering data-analysis code: code, items and results"
+type: software
+authors:
+  - family-names: Sullivan
+    given-names: William
+    affiliation: "Department of Electrical and Computer Engineering, University of Nevada, Las Vegas"
+  - family-names: Fonua
+    given-names: Ilaisaane
+    affiliation: "Department of Electrical and Computer Engineering, University of Nevada, Las Vegas"
+  - family-names: Latifi
+    given-names: Shahram
+    affiliation: "Department of Electrical and Computer Engineering, University of Nevada, Las Vegas"
+repository-code: "https://github.com/willsulli2004/open-vs-frontier-llm-eval"
+license: MIT
+keywords:
+  - large language models
+  - open-weight models
+  - model evaluation
+  - inference cost
+  - hallucination
+  - abstention
+  - code generation
