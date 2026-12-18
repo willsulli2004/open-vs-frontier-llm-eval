@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "Open-weight vs. frontier language models for engineering data-analysis code: code, items and results"
 type: software
+doi: 10.5281/zenodo.25398520
 authors:
   - family-names: Sullivan
     given-names: William

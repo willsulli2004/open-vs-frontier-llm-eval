@@ -1,5 +1,7 @@
 # Open-weight vs. frontier language models for engineering data-analysis code
 
+[![DOI](https://zenodo.org/badge/1502554547.svg)](https://doi.org/10.5281/zenodo.25398520)
+
 Code, test items, raw model responses and analysis for the paper
 
 > W. Sullivan, I. Fonua and S. Latifi, "Open-Weight Versus Frontier Proprietary
@@ -183,7 +185,10 @@ and run `python -m src.run --run-id selfhost --models deepseek_selfhost --sample
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). GitHub shows a "Cite this repository"
+Version 1.0 of this repository is archived on Zenodo:
+https://doi.org/10.5281/zenodo.25398521. The DOI
+https://doi.org/10.5281/zenodo.25398520 always points to the latest version.
+See [`CITATION.cff`](CITATION.cff); GitHub shows a "Cite this repository"
 button for it.
 
 ## License
